@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruben Plazier | Experience Klassiek Agency</title>
+<meta name="description" content="Ruben Plazier, piano. Experience Klassiek Agency.">
+<link rel="icon" href="assets/logo-ink.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="artist-page">
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logo-ink.png" alt="">
+      <b>Experience Klassiek</b>
+      <span class="nav-tag">Agency</span>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html#artiesten">Artiesten</a></li>
+        <li><a href="index.html#programmas">Programma's</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section style="padding-top:0;padding-bottom:clamp(30px,5vw,60px)">
+  <div class="wrap">
+    <a class="back" href="index.html#artiesten">&larr; Alle artiesten</a>
+    <article class="profile" id="ruben-plazier">
+      <div class="profile-photo">
+        <img src="assets/ruben.jpg" alt="Ruben Plazier">
+        <span class="tag">Piano</span>
+      </div>
+      <div>
+        <h1 style="font-size:clamp(2.2rem,4.6vw,3.8rem);margin-bottom:.1em">Ruben Plazier</h1>
+        <p class="role">Piano</p>
+        <p>Ruben Plazier (Delft, 1998) is een klassiek pianist, gevormd in de traditie van de Russische pianoschool. Op zijn veertiende begon hij aan het Rotterdams Conservatorium bij Stéphane De May, die hem in contact bracht met de Franse pianist Jean-Bernard Pommier — een ontmoeting die zijn spel voorgoed zou veranderen. Na jaren pendelen tussen Rotterdam, Béziers en Parijs behaalde hij met unanimiteit van de jury zijn Diplôme Supérieur de Concertiste aan de École Normale de Musique Alfred Cortot. Als solist speelde hij concerto's met orkest en trad hij op in zalen als het Concertgebouw Amsterdam en De Doelen Rotterdam, evenals in New York en Los Angeles. Naast het podium stelt hij de klassieke programmering samen van De Doelen (seizoen 2026/27) en het Muziekgebouw Eindhoven, en is hij actief als duo met violiste Karen Su en oprichter van de concertreeks Experience Klassiek.</p>
+        <div class="profile-links">
+          <a class="btn" href="https://rubenplazier.com" target="_blank" rel="noopener">rubenplazier.com</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="podium" class="podium">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Beeld</span>
+      <h2>Foto's</h2>
+    </div>
+    <div class="shots duo">
+      <figure class="shot">
+        <img src="assets/ruben-steinway.jpg" alt="Ruben Plazier aan de Steinway" loading="lazy">
+        <figcaption><span>Op het podium</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/ruben-portret-blauw.jpg" alt="Portret van Ruben Plazier" loading="lazy">
+        <figcaption><span>Portret</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="videos" style="border-top:3px solid var(--ink)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Media</span>
+      <h2>Video's</h2>
+    </div>
+    <div class="videos">
+      <div class="video">
+        <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/QpWGrZuLZ3A" title="Chopin, Andante spianato et grande polonaise brillante op. 22" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <h3>Chopin, Andante spianato et grande polonaise brillante op. 22</h3>
+        
+      </div>
+      <div class="video">
+        <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/wtS4KAqYQ3k" title="Poulenc, Sonate voor viool en piano" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <h3>Poulenc, Sonate voor viool en piano</h3>
+        <p>Met Karen Su</p>
+      </div>
+      <div class="video">
+        <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/qyjDNVudzis" title="Grieg, Andante con moto" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <h3>Grieg, Andante con moto</h3>
+        <p>Pianotrio</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Experience Klassiek</span>
+    <span>Karen Su &middot; Ruben Plazier &middot; Luc Tooten</span>
+  </div>
+</footer>
+
+<script>
+(function(){var s=document.querySelectorAll('.shot');if(!('IntersectionObserver' in window)){s.forEach(function(e){e.classList.add('in')});return;}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target);}})},{threshold:.15});
+s.forEach(function(e){o.observe(e)});})();
+</script>
+</body>
+</html>
